@@ -1,7 +1,4 @@
 # Player
-table {
-    width:100%;
-}
 | **Type** | **Description** |   
 | --- | --- |
 | **User Story ID** | US 01.01.01 |
