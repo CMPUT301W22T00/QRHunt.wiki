@@ -1,4 +1,4 @@
-# Meet 0 
+# **Meet 0**
 
 #### Date: 2022-01-14
 #### Total Time: 1hr 15minutes 
@@ -89,7 +89,7 @@
  - App logo -- Omar, Matt
  - Activity diagrams for a better outline of the project (optional)
 
-# Meet 1
+# **Meet 1**
 
 #### Date: 2022-01-28
 #### Total Time: 1hr 44minutes 22seconds 
@@ -166,7 +166,7 @@ Allan Ma
 - Feb 10, 2022 -- Check over Product Backlog for any updates 
 - Feb 11, 2022 -- Look over deliverables then send off (if no revisions are made) 
 
-# Meet 2
+# **Meet 2**
 
 #### Date: 
 #### Total Time:
@@ -175,6 +175,7 @@ Allan Ma
 ## Attendence: 
 
 ## Agenda: 
+- Discuss what we had completed from last two weeks to do list 
 - Discussing StoryBoarding / UI Mockups (Finalization) 
 - Cross-referencing User Stories to CRC Cards (Delegate) 
 - Cross-referencing User Stories to Issues (Delegate)
