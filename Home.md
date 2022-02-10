@@ -1,7 +1,7 @@
 # Welcome to the QRHunt wiki!
 
 ## Team Members:
-- kezzayuno
+- Kezziah Ayuno (kezzayuno)
 - Mattwmaster58
 - QueenBeta
 - ahanatuke
