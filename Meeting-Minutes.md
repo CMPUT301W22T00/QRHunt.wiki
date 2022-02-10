@@ -1,10 +1,12 @@
 # **Meet 0**
 
-#### Date: 2022-01-14
-#### Total Time: 1hr 15minutes 
-#### Start Call: 14:00 MST
+Date: 2022-01-14
 
-## Attendence: 
+Total Time: 1hr 15minutes 
+
+Start Call: 14:00 MST
+
+Attendence: 
 - Matt Marcus
 - Alinn Martinez
 - Kezziah Ayuno 
@@ -12,7 +14,7 @@
 - Omar Niazie
 - Allan Ma
 
-## Agenda: 
+Agenda: 
 - Division of tasks 
 - Creating product backlog 
 - Interface mockups planning 
@@ -20,16 +22,18 @@
 - UML diagrams
 - Object-Oriented Analysis 
 
-## Meeting Notes:
+Meeting Notes:
 
-### Overview: 
+NA
+
+Overview: 
 - Discussed division of tasks
 - Discussed deliverables
 
-### Division of Tasks: 
+Division of Tasks: 
  - Split by Project # assignments 
 
-### Interface Mockups (aim is to create one draft to work off of) 
+Interface Mockups (aim is to create one draft to work off of) 
   - Ideas
     - Starting screen w/ logo 
     - Bottom-sheet format 
@@ -73,16 +77,16 @@
   - QR code w/ magnifying glass 
   - QR + map  
 
-### Additional Notes:
+Additional Notes:
  - QR codes are the "passwords" 
 
-## Next Meeting Discussion:
+Next Meeting Discussion:
  - Storyboard mockups 
  - Example run-through (partial story form) 
  - UML diagrams 
  - Object-Oriented Analysis  
 
-## To do (for next two weeks): 
+To do (for next two weeks): 
  - Product Backlog created *.md -- Kezziah 
    - Formatting as *.cvs file(?) -- Matt will confirm 
  - Interface Draft -- Alinn (approximately 7 *.png images)
@@ -91,26 +95,28 @@
 
 # **Meet 1**
 
-#### Date: 2022-01-28
-#### Total Time: 1hr 44minutes 22seconds 
-#### Start Call: 2PM MST
+Date: 2022-01-28
 
-## Attendence: 
-Matt Marcus
-Alinn Martinez
-Kezziah Ayuno
-Anya Hanatuke
-Omar Niazie
-Allan Ma
+Total Time: 1hr 44minutes 22seconds 
 
-## Agenda: 
+Start Call: 2PM MST
+
+Attendence: 
+- Matt Marcus
+- Alinn Martinez
+- Kezziah Ayuno
+- Anya Hanatuke
+- Omar Niazie
+- Allan Ma
+
+Agenda: 
 - See mockups 
   - Feedback, updates  
   - UI
   - App logo
 - See Object-Oriented Analysis (CRC -- https://miro.com/app/board/uXjVOT3X780=/?invite_link_id=60481038617)
 
-## Meeting Notes:
+Meeting Notes:
 - Picking LOGO -- between V9 and V10 (for now V10 is chosen) 
   - LOGO effects put on pause (may not need a loading screen) 
   - App Icon -- LOGO outside (V1, V3)
@@ -144,20 +150,21 @@ Allan Ma
   - How far away it is from our present location 
 - Background is opaque 
 
-### Overview: 
+Overview: 
 - Discussing UI mockups 
 
-### Additional Notes:
-- NA
+Additional Notes:
 
-## Next Meeting Discussion:
+NA
+
+Next Meeting Discussion:
 - Default profile icons 
 - QR tier icons 
 - Updated UI mockups / StoryBoard Mockups 
 - Crosscheck deliverables 
 - Partial Story Form (run-through) 
 
-## To do (for next two weeks): 
+To do (for next two weeks): 
 - Feb 7, 2022 -- Updated Mockups and StoryBoard finished and reviewed (Alinn)
 - Feb 8, 2022 (or earlier) -- CRC first draft finished (Matt)
   - Follow-up review from Anya and Allan 
@@ -168,30 +175,30 @@ Allan Ma
 
 # **Meet 2**
 
-#### Date: 
-#### Total Time:
-#### Start Call: 
+Date: 
+Total Time:
+Start Call: 
 
-## Attendence: 
+Attendence: 
 
-## Agenda: 
+Agenda: 
 - Discuss what we had completed from last two weeks to do list 
 - Discussing StoryBoarding / UI Mockups (Finalization) 
 - Cross-referencing User Stories to CRC Cards (Delegate) 
 - Cross-referencing User Stories to Issues (Delegate)
 - Discussion of Tool Use
 
-## Meeting Notes:
+Meeting Notes:
 
-### Overview: 
+Overview: 
 
-### Additional Notes:
+Additional Notes:
 - Continuous update of backlog when needed 
 - Continuous Update of mockups and storyboards when needed 
 
-## Next Meeting Discussion:
+Next Meeting Discussion:
 
-## To do (for next two weeks): 
+To do (for next two weeks): 
 - UML Diagrams (Delegate) 
 - Addressing Feedback from TA (once it arrives) 
 - Code Base Prototype Planning (should have half of the requirements, tangible to the user, source code in repo) 
