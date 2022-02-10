@@ -1,6 +1,6 @@
 # Welcome to the QRHunt wiki!
 
-## [Problem Specs](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439) [eclass]
+[Problem Specs](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439) [eclass]
 
 ## Team Members
 - Kezziah Ayuno (kezzayuno)
