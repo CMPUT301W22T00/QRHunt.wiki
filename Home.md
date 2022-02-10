@@ -1,6 +1,8 @@
 # Welcome to the QRHunt wiki!
 
-## Team Members:
+## [Problem Specs](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439) [eclass]
+
+## Team Members
 - Kezziah Ayuno (kezzayuno)
 - Mattwmaster58
 - QueenBeta
