@@ -8,6 +8,9 @@
 - niazieo
 - Holy-Hero
 
+## Project 1 Deliverables
+- [Team ](https://github.com/CMPUT301W22T00/QRHunt/blob/main/doc/team.txt)
+
 ## Project 2 Deliverables
 - [Product BackLog](https://github.com/CMPUT301W22T00/QRHunt/projects/1)
 - [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard)
