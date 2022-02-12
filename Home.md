@@ -17,6 +17,7 @@
 - [Product BackLog](https://github.com/CMPUT301W22T00/QRHunt/projects/1)
 - [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard)
 - [User Interface Mockups](https://github.com/CMPUT301W22T00/QRHunt/wiki/User-Interface-Mockups)
+- [Object-Oriented Analysis](https://github.com/CMPUT301W22T00/QRHunt/wiki/Object-Oriented-Analysis)
 - [Object-Oriented Analysis](https://miro.com/app/board/uXjVOT3X780=/?invite_link_id=788149331933)
 
 
