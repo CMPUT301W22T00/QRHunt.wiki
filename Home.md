@@ -18,7 +18,7 @@
 - [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard)
 - [User Interface Mockups](https://github.com/CMPUT301W22T00/QRHunt/wiki/User-Interface-Mockups)
 - [Object-Oriented Analysis](https://miro.com/app/board/uXjVOT3X780=/?invite_link_id=788149331933)
-<iframe width="768" height="432" src="https://miro.com/app/embed/uXjVOT3X780=/?pres=1&frameId=3458764518758531025" frameBorder="0" scrolling="no" allowFullScreen></iframe>
+![QRHunt_CRC](https://user-images.githubusercontent.com/47871461/153689564-6e701919-17d2-48f2-a25b-532fc7fa9c32.png)
 
 ## Project 3 Deliverables
 - [UML](https://github.com/CMPUT301W22T00/QRHunt/wiki/UML)
