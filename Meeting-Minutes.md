@@ -4,9 +4,9 @@ Date: 2022-01-14
 
 Total Time: 1hr 15minutes 
 
-Start Call: 14:00 MST
+Start Call: 2PM MST
 
-Attendence: 
+Attendance: 
 - Matt Marcus
 - Alinn Martinez
 - Kezziah Ayuno 
@@ -101,7 +101,7 @@ Total Time: 1hr 44minutes 22seconds
 
 Start Call: 2PM MST
 
-Attendence: 
+Attendance: 
 - Matt Marcus
 - Alinn Martinez
 - Kezziah Ayuno
@@ -175,20 +175,30 @@ To do (for next two weeks):
 
 # **Meet 2**
 
-Date: 
-Total Time:
-Start Call: 
+Date: 2022-02-11 
 
-Attendence: 
+Total Time: 2hrs 2mins
+
+Start Call: 6PM MST
+
+Attendance: 
+- Matt Marcus
+- Alinn Martinez
+- Kezziah Ayuno
+- Anya Hanatuke
+- Omar Niazie
+- Allan Ma
 
 Agenda: 
-- Discuss what we had completed from last two weeks to do list 
 - Discussing StoryBoarding / UI Mockups (Finalization) 
-- Cross-referencing User Stories to CRC Cards (Delegate) 
-- Cross-referencing User Stories to Issues (Delegate)
+- Cross-referencing User Stories to CRC Cards
+- Cross-referencing User Stories to Issues
 - Discussion of Tool Use
 
 Meeting Notes:
+- Finalized CRC Cards by cross-referencing it to the User Stories 
+- Finalized cross-referencing for User Stories to Issues 
+- Asked about how to define “unique QR code” (KC)
 
 Overview: 
 
@@ -197,10 +207,19 @@ Additional Notes:
 - Continuous Update of mockups and storyboards when needed 
 
 Next Meeting Discussion:
+- TA feedback 
+- UML Diagram(s)
+- Code Base Prototype Planning
+- Planning Test Cases
+- Sprint Planning Reviews 
 
 To do (for next two weeks): 
-- UML Diagrams (Delegate) 
-- Addressing Feedback from TA (once it arrives) 
-- Code Base Prototype Planning (should have half of the requirements, tangible to the user, source code in repo) 
-- Planning Test Cases 
+- Allan -- Uploads CRC (*.png) cards to Wiki
+- Anya -- Cross-reference User Stories  to First Final Draft (Mockup / Sequences)
+- Allan -- Cross-reference User Stories to second/third Final Draft (Mockup / Sequences)
+- Omar -- Cross-reference User Stories to second/third Final Draft (Mockup / Sequences)
+- Kezziah -- UML Diagrams 
+- Addressing Feedback from TA (once it arrives)
+- Code Base Prototype Planning (should have half of the requirements, tangible to the user, source code in repo)
+- Planning Test Cases
 - Sprint Planning and Reviews -- maintaining record of what user stories are planned for each weekly sprint at its start (who is working on them)
