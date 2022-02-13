@@ -2,10 +2,6 @@
 
 [Insert App Icon Here]
 
-# User Interface (UI) Mockups - Labelled
-
-![User Interface Mockups (Labelled) - Revised](https://user-images.githubusercontent.com/96447342/153778349-3663c47b-b33f-43cf-a2d5-0fafb7948139.png)
-
 
 ## Notes
 
@@ -33,7 +29,12 @@
 - doesn't have the sort option (still don't know if both should have this)
 
 ## Player's (other people from the user's (your) perspective) QR Profile:
-- has the scanned (already by you) flag    
+- has the scanned (already by you) flag 
+
+
+# User Interface (UI) Mockups - Labelled
+
+![User Interface Mockups (Labelled) - Revised](https://user-images.githubusercontent.com/96447342/153778349-3663c47b-b33f-43cf-a2d5-0fafb7948139.png)
 
 
 # User Interface (UI) Mockups - No Labels
