@@ -7,8 +7,7 @@
 ![User Interface Mockups](https://user-images.githubusercontent.com/96447342/153737044-e6b4fa0f-5e6c-461a-9013-e9b73c522f61.png)
 
 ## Notes
-
-     ## Terminology:
+## Terminology:
            _User_ - Refers to self (you - as a user of the app)
            _Player_ - Refers to other people that use the app
            _Owner_  - Refers to the entity that owns the infrastructure that the game runs on
