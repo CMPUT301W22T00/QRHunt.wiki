@@ -2,9 +2,10 @@
 
 [Insert App Icon Here]
 
-# User Interface (UI) Mockups
+# User Interface (UI) Mockups - Labelled
 
-![User Interface Mockups](https://user-images.githubusercontent.com/96447342/153737044-e6b4fa0f-5e6c-461a-9013-e9b73c522f61.png)
+![User Interface Mockups (Labelled) - Revised](https://user-images.githubusercontent.com/96447342/153778349-3663c47b-b33f-43cf-a2d5-0fafb7948139.png)
+
 
 ## Notes
 
@@ -33,6 +34,11 @@
 
 ## Player's (other people from the user's (your) perspective) QR Profile:
 - has the scanned (already by you) flag    
+
+
+# User Interface (UI) Mockups - No Labels
+
+![User Interface Mockups (No Labels) - Revised](https://user-images.githubusercontent.com/96447342/153778369-89e62286-bedb-431d-99b5-f222376db278.png)
 
 
 **ANYA'S COMMENTED VERSION**
