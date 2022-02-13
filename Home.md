@@ -5,7 +5,7 @@
 ## Team Members
 - Kezziah Ayuno (kezzayuno)
 - Mattwmaster58
-- QueenBeta
+- Alinn Martinez (QueenBeta)
 - ahanatuke
 - niazieo
 - Holy-Hero
