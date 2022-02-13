@@ -1,3 +1,5 @@
+# App Icon
+
 [Insert App Icon Here]
 
 # User Interface (UI) Mockups
