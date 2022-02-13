@@ -4,12 +4,12 @@
 
 ![User Interface Mockups](https://user-images.githubusercontent.com/96447342/153737044-e6b4fa0f-5e6c-461a-9013-e9b73c522f61.png)
 
-**Notes:**
+****Notes:**
 
        Terminology:
            _User_ - Refers to self (you - as a user of the app)
-           Player - Refers to other people
-           Owner  - Refers to the client(?)
+           _Player_ - Refers to other people
+           _Owner_  - Refers to the client(?)
 
        Differences in User vs. Player Interfaces:
            
