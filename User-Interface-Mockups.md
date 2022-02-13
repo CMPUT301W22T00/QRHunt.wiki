@@ -1,6 +1,6 @@
 [Insert App Icon Here]
 
-# USER INTERFACE MOCKUPS
+# User Interface (UI) Mockups
 
 ![User Interface Mockups](https://user-images.githubusercontent.com/96447342/153737044-e6b4fa0f-5e6c-461a-9013-e9b73c522f61.png)
 
