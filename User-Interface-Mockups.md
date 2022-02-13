@@ -6,7 +6,7 @@
 
 ****Notes:**
 
-       Terminology:
+      ``` Terminology:
            _User_ - Refers to self (you - as a user of the app)
            _Player_ - Refers to other people
            _Owner_  - Refers to the client(?)
@@ -31,7 +31,7 @@
 
            **Player's (other people from the user's (your) perspective) QR Profile:**
                   - has the scanned (already by you) flag    
-
+```
 
 **ANYA'S COMMENTED VERSION**
 ![UI-mockups-commented](https://user-images.githubusercontent.com/97193637/153736083-1bfe2043-614c-47b6-a70b-7d0daf2047a0.png)
