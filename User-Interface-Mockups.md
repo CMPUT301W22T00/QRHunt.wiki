@@ -9,7 +9,7 @@
       Terminology:
            _User_ - Refers to self (you - as a user of the app)
            _Player_ - Refers to other people
-           _Owner_  - Refers to the client(?)
+           _Owner_  - Refers to the entity that owns the infrastructure that the game runs on
 
        Differences in User vs. Player Interfaces:
            
