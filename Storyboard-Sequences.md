@@ -21,7 +21,7 @@
 
 
 # Searching Players + Browsing Profile & QRs
-![Storyboard Seq 2 - FINAL](https://user-images.githubusercontent.com/96447342/153937636-1546385f-9b96-4fb8-a542-107427750a15.png)
+![Storyboard Seq 2 - FINAL](https://user-images.githubusercontent.com/96447342/153950150-91c3216b-9d8d-4d2f-b4c0-f7f42d8e4a9e.png)
 
 
 
