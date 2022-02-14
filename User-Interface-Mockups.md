@@ -1,6 +1,6 @@
 # App Icon
 
-![Final Icon](https://user-images.githubusercontent.com/64748874/153800594-c9ccec74-a950-4c30-80b7-dfead89a3c18.png)
+![Final Minimal QRH](https://user-images.githubusercontent.com/64748874/153803310-3bf990cd-576d-45bb-afee-7dd4052741f0.png)
 
 ## Notes
 
