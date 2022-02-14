@@ -3,7 +3,7 @@
 ![Final Minimal QRH](https://user-images.githubusercontent.com/64748874/153803310-3bf990cd-576d-45bb-afee-7dd4052741f0.png)
 
 # UI Notes
-
+- Download images to view in better quality
 ## Terminology
 
 - _User_ - Refers to self (you - as a user of the app)
