@@ -2,7 +2,7 @@
 
 ## Arrows
 - Red - transitions
-- Red (connected) - continuation 
+- Red (Connected) - continuation 
 - Purple (Double) - alternative option of usage
 
 ## Terminology
