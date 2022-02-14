@@ -1,3 +1,8 @@
+# Notes
+
+- Red Arrows - transitions
+- Purple Double Arrows - alternative action/usage
+
 # Storyboard Sequences
 
 ![SB1](https://user-images.githubusercontent.com/96447342/153783264-7af34f50-aeec-4ce2-83f5-41b60ea27c01.png)
