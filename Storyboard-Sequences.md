@@ -39,6 +39,10 @@
 
 
 # Accessing Account on Other Devices
+![Storyboard Seq 6 - FINAL](https://user-images.githubusercontent.com/96447342/153947924-1bef6865-d3bf-4553-964e-0797996811c1.png)
+
+
+# Owner View
 
  
 
