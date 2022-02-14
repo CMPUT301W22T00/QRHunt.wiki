@@ -33,6 +33,9 @@
 
 # User Interface (UI) Mockups - Labelled
 
+![User Interface Mockups (Labelled) - FINAL](https://user-images.githubusercontent.com/96447342/153922833-8e314fb4-5cb7-488a-b3c8-d246cc59b2b4.png)
+
+
 ![User Interface Mockups (Labelled) - Revised](https://user-images.githubusercontent.com/96447342/153778349-3663c47b-b33f-43cf-a2d5-0fafb7948139.png)
 
 
@@ -40,8 +43,5 @@
 
 ![User Interface Mockups (No Labels) - Revised](https://user-images.githubusercontent.com/96447342/153778369-89e62286-bedb-431d-99b5-f222376db278.png)
 
-
-**ANYA'S COMMENTED VERSION**
-![UI-mockups-commented](https://user-images.githubusercontent.com/97193637/153736083-1bfe2043-614c-47b6-a70b-7d0daf2047a0.png)
 
 
