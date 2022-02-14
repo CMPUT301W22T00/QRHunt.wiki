@@ -18,7 +18,7 @@
 - [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard-Sequences)
 - [User Interface Mockups](https://github.com/CMPUT301W22T00/QRHunt/wiki/User-Interface-Mockups)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W22T00/QRHunt/wiki/Object-Oriented-Analysis)
-
+- [User Stories](https://github.com/CMPUT301W22T00/QRHunt/wiki/User-Stories)
 
 ## Project 3 Deliverables
 - [UML](https://github.com/CMPUT301W22T00/QRHunt/wiki/UML)
