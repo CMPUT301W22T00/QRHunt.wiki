@@ -1,6 +1,18 @@
-# Notes
-- Red Arrows - transitions
-- Purple Double Arrows - alternative option of usage
+# Storyboard Notes
+
+## Arrows
+- Red - transitions
+- Red (connected) - continuation 
+- Purple (Double) - alternative option of usage
+
+## Terminology
+
+- _User_ - Refers to self (you - as a user of the app)
+
+- _Player_ - Refers to other people that use the app
+
+- _Owner_  - Refers to the entity that owns the infrastructure that the game runs on
+
 
 
 # Opening App + Scanning
