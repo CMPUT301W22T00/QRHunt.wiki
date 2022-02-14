@@ -33,8 +33,12 @@
 # Viewing Game-Wide High Scores
 ![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153937924-15ab9af7-c8b7-4f22-8c44-aa7356403e21.png)
 
+
 # Generating User's QR Profile
-![Storyboard Seq 5 - FINAL](https://user-images.githubusercontent.com/96447342/153944990-738efcb3-69b3-41ed-af2a-2b56c2e5815d.png)
+![Storyboard Seq 5 - FINAL](https://user-images.githubusercontent.com/96447342/153945460-98400af6-2d2b-490b-b4d3-2f28ab3b5b90.png)
+
+
+# Accessing Account on Other Devices
 
  
 
