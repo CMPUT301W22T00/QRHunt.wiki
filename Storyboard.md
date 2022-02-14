@@ -1,8 +1,13 @@
+# Notes
+- Red Arrows - transitions
+- Purple Double Arrows - alternative option of usage
+
 # Storyboard Sequences
 
 
 # Opening App + Scanning
--
+![Storyboard Seq 1 - FINAL (compressed)](https://user-images.githubusercontent.com/96447342/153938157-5f88b36e-c022-4b62-99ce-5fe8cb84f71e.png)
+
 
 
 # Searching Players + Browsing Profile & QRs
