@@ -31,7 +31,7 @@
 
 
 # Viewing Game-Wide High Scores
-![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153937924-15ab9af7-c8b7-4f22-8c44-aa7356403e21.png)
+![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153952077-92c63fef-f5ee-4757-83b7-c7a608f48c38.png)
 
 
 # Generating User's QR Profile
