@@ -36,9 +36,6 @@
 ![User Interface Mockups (Labelled) - FINAL](https://user-images.githubusercontent.com/96447342/153922833-8e314fb4-5cb7-488a-b3c8-d246cc59b2b4.png)
 
 
-![User Interface Mockups (Labelled) - Revised](https://user-images.githubusercontent.com/96447342/153778349-3663c47b-b33f-43cf-a2d5-0fafb7948139.png)
-
-
 # User Interface (UI) Mockups - No Labels
 
 ![User Interface Mockups (No Labels) - Revised](https://user-images.githubusercontent.com/96447342/153778369-89e62286-bedb-431d-99b5-f222376db278.png)
