@@ -6,7 +6,7 @@
 - Kezziah Ayuno (kezzayuno)
 - Mattwmaster58
 - Alinn Martinez (QueenBeta)
-- ahanatuke
+- Anya Hanatuke (ahanatuke)
 - niazieo
 - Allan Ma (Holy-Hero)
 
