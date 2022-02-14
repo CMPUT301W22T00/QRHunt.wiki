@@ -1,5 +1,5 @@
 # Storyboard Notes
-
+- Download images to view in better quality
 ## Arrows
 - Red - transitions
 - Red (Connected) - continuation 
