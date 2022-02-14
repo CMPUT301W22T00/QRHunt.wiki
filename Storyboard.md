@@ -1,8 +1,7 @@
+# Storyboard Sequences
 # Notes
 - Red Arrows - transitions
 - Purple Double Arrows - alternative option of usage
-
-# Storyboard Sequences
 
 
 # Opening App + Scanning
