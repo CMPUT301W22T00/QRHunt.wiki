@@ -45,6 +45,9 @@
 # Owner View
 ![Storyboard Seq 7 - FINAL](https://user-images.githubusercontent.com/96447342/153958731-bf03933b-180c-41da-a714-1c58a577d20a.png)
 
+![Storyboard Seq 8 - FINAL](https://user-images.githubusercontent.com/96447342/153960099-22d3c848-8f9d-4126-b6b5-32cc6406a8f4.png)
+
+
 
  
 
