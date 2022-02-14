@@ -1,16 +1,26 @@
 # Notes
-
 - Red Arrows - transitions
-- Purple Double Arrows - alternative action/usage
-
-![SB1](https://user-images.githubusercontent.com/96447342/153783264-7af34f50-aeec-4ce2-83f5-41b60ea27c01.png)
+- Purple Double Arrows - alternative option of usage
 
 
-![SB2](https://user-images.githubusercontent.com/96447342/153783278-e62cdb0d-47c4-4e57-b590-10b295aa95eb.png)
+# Opening App + Scanning
+![Storyboard Seq 1 - FINAL (compressed)](https://user-images.githubusercontent.com/96447342/153938157-5f88b36e-c022-4b62-99ce-5fe8cb84f71e.png)
 
 
-![SB3](https://user-images.githubusercontent.com/96447342/153783281-225488c3-8fe8-4ccd-9bd9-ee2790eef5f7.png)
+
+# Searching Players + Browsing Profile & QRs
+![Storyboard Seq 2 - FINAL](https://user-images.githubusercontent.com/96447342/153937636-1546385f-9b96-4fb8-a542-107427750a15.png)
 
 
-![SB4](https://user-images.githubusercontent.com/96447342/153783284-670ba240-75d1-4910-baf2-eb6b0194bb0f.png)
+
+# Map + User Profile & QRs
+![Storyboard Seq 3 - FINAL](https://user-images.githubusercontent.com/96447342/153937727-0a1f5467-0113-4a37-8887-cef5e66d67b2.png)
+
+
+
+# Viewing Game-Wide High Scores
+![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153937924-15ab9af7-c8b7-4f22-8c44-aa7356403e21.png)
+
+ 
+
  
