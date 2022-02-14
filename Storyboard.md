@@ -1,4 +1,3 @@
-# Storyboard Sequences
 # Notes
 - Red Arrows - transitions
 - Purple Double Arrows - alternative option of usage
