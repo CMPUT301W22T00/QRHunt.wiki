@@ -26,7 +26,7 @@
 
 
 # Map + User Profile & QRs
-![Storyboard Seq 3 - FINAL](https://user-images.githubusercontent.com/96447342/153937727-0a1f5467-0113-4a37-8887-cef5e66d67b2.png)
+![Storyboard Seq 3 - FINAL](https://user-images.githubusercontent.com/96447342/153953641-483691bc-8c4c-40bf-ab39-cc4178c511df.png)
 
 
 
