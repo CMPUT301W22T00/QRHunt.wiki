@@ -15,7 +15,7 @@
 
 ## Project 2 Deliverables
 - [Product BackLog](https://github.com/CMPUT301W22T00/QRHunt/projects/1)
-- [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard)
+- [Storyboard Sequences](https://github.com/CMPUT301W22T00/QRHunt/wiki/Storyboard-Sequences)
 - [User Interface Mockups](https://github.com/CMPUT301W22T00/QRHunt/wiki/User-Interface-Mockups)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W22T00/QRHunt/wiki/Object-Oriented-Analysis)
 
