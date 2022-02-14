@@ -1,0 +1,23 @@
+# Storyboard Sequences
+
+
+# Opening App + Scanning
+-
+
+
+# Searching Players + Browsing Profile & QRs
+![Storyboard Seq 2 - FINAL](https://user-images.githubusercontent.com/96447342/153937636-1546385f-9b96-4fb8-a542-107427750a15.png)
+
+
+
+# Map + User Profile & QRs
+![Storyboard Seq 3 - FINAL](https://user-images.githubusercontent.com/96447342/153937727-0a1f5467-0113-4a37-8887-cef5e66d67b2.png)
+
+
+
+# Viewing Game-Wide High Scores
+![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153937924-15ab9af7-c8b7-4f22-8c44-aa7356403e21.png)
+
+ 
+
+ 
