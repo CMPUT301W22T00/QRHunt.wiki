@@ -4,10 +4,10 @@
 
 ## Team Members
 - Kezziah Ayuno (kezzayuno)
-- Mattwmaster58
+- Matt Marcus (Mattwmaster58)
 - Alinn Martinez (QueenBeta)
 - Anya Hanatuke (ahanatuke)
-- niazieo
+- Omar Niazie (niazieo)
 - Allan Ma (Holy-Hero)
 
 ## Project 1 Deliverables
