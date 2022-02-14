@@ -8,7 +8,7 @@
 - Alinn Martinez (QueenBeta)
 - ahanatuke
 - niazieo
-- Holy-Hero
+- Allan Ma (Holy-Hero)
 
 ## Project 1 Deliverables
 - [Team ](https://github.com/CMPUT301W22T00/QRHunt/blob/main/doc/team.txt)
