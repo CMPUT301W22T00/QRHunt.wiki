@@ -5,6 +5,7 @@
 # UI Notes
 
 ## Terminology
+
 - _User_ - Refers to self (you - as a user of the app)
 
 -_Player_ - Refers to other people that use the app
