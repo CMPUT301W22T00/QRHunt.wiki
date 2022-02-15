@@ -3,15 +3,15 @@
 [Problem Specs](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439) [eclass]
 
 ## Team Members
-- Kezziah Ayuno (kezzayuno)
-- Matt Marcus (Mattwmaster58)
-- Alinn Martinez (QueenBeta)
-- Anya Hanatuke (ahanatuke)
-- Omar Niazie (niazieo)
-- Allan Ma (Holy-Hero)
+- [Kezziah Ayuno](https://github.com/kezzayuno)
+- [Matt Marcus](https://github.com/Mattwmaster58)
+- [Alinn Martinez](https://github.com/QueenBeta)
+- [Anya Hanatuk](https://github.com/ahanatuke)
+- [Omar Niazie](https://github.com/niazieo)
+- [Allan Ma](https://github.com/Holy-Hero)
 
 ## Project 1 Deliverables
-- [Team ](https://github.com/CMPUT301W22T00/QRHunt/blob/main/doc/team.txt)
+- [Team](https://github.com/CMPUT301W22T00/QRHunt/blob/main/doc/team.txt)
 
 ## Project 2 Deliverables
 - [Product BackLog](https://github.com/CMPUT301W22T00/QRHunt/projects/1)
