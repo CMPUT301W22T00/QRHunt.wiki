@@ -136,7 +136,7 @@
 | **Type** | **Description** |   
 | --- | --- |
 | **User Story ID** | US 09.01.01 |
-| **Description** | As an owner, I don’t want to store big images online because I don't want to transfer big images. |
+| **Description** | As an owner, I don't want to store big images online because of storage and download costs |
 
 | **Type** | **Description** |   
 | --- | --- |
