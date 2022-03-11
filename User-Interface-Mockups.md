@@ -37,4 +37,16 @@
 
 ![User Interface Mockups (No Labels)](https://user-images.githubusercontent.com/96447342/153927121-db989d1c-5cba-4b15-8b43-b6bd1fdf6d77.png)
 
+# User Interface (UI) Colour Scheme
+
+![Colour Scheme](https://user-images.githubusercontent.com/96447342/157789830-c9231e13-dd56-4feb-abf6-68cf6f583491.png)
+
+# User Interface (UI) Icon & Item Details
+
+[UI - Rectangles & Icons.pdf](https://github.com/CMPUT301W22T00/QRHunt/files/8228482/UI.-.Rectangles.Icons.pdf)
+
+
+
+
+
 
