@@ -31,11 +31,11 @@
 
 # User Interface (UI) Mockups - Labelled
 
-![User Interface Mockups (Labelled)](https://user-images.githubusercontent.com/96447342/153922833-8e314fb4-5cb7-488a-b3c8-d246cc59b2b4.png)
+![UI (Labelled) Project 3 Update](https://user-images.githubusercontent.com/96447342/158053901-521390ca-e598-47c1-ad8b-5426c494e485.png)
 
 # User Interface (UI) Mockups - No Labels
 
-![User Interface Mockups (No Labels)](https://user-images.githubusercontent.com/96447342/153927121-db989d1c-5cba-4b15-8b43-b6bd1fdf6d77.png)
+![UI (No Labels) - Project 3 Update](https://user-images.githubusercontent.com/96447342/158053907-e1f52aca-be49-479c-bbd3-e635255371e6.png)
 
 # User Interface (UI) Colour Scheme
 
