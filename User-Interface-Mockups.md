@@ -55,9 +55,9 @@
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| ic_button_search  | Search Icon 2  | Main Off-White Blue (light)  | X: 493px Y: 276px  W: 43px H: 43px | 
-| ic_pfp_light  | Face Icon 3  | Main Off-White Blue (light)  | X: 793px Y: 274px  W: 48px H: 47px |
-| ic_button_camera  | -  | Main Off-White Blue (light)  | X: 627px Y: 819px  W: 79px H: 79px |
+| ic_button_search  | Search Icon 2  | Main Off-White Blue (light)  | W: 43px H: 43px | 
+| ic_pfp_light  | Face Icon 3  | Main Off-White Blue (light)  | W: 48px H: 47px |
+| ic_button_camera  | -  | Main Off-White Blue (light)  | W: 79px H: 79px |
 
 
 
@@ -117,7 +117,7 @@
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
 | ic_pfp_dark  | Face Icon 15  | Black  | --  |
-| ic_button_back | Keyboard Backspace Icon 7 | Main Off-White Blue (light) | X: 1998px Y: 3683px  W: 36px H: 36px |
+| ic_button_back | Keyboard Backspace Icon 7 | Main Off-White Blue (light) | W: 36px H: 36px |
 
 
 
@@ -138,11 +138,11 @@
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| ic_button_settings_gear  | Settings Icon 9  | Main Off-White Blue (light)  | X: 491px Y: 1405px  W: 40px H: 40px  |
-| ic_pfp_light  | Face Icon 34  | Main Off-White Blue (light)  | X: 788px Y: 1402px  W: 48px H: 47px |
-| ic_button_generate_profile  | Qr Code Icon 12  | Main Off-White Blue (light)  | X: 767px Y: 1506px  W: 60px H: 60px |
-| ic_button_sort  | Sort Icon 4  | Main Off-White Blue (light)  | X: 500px Y: 1800px  W: 44px H: 44px  |
-| ic_image_gallery  | Image Icon 32  | Main Off-White Blue (light)  | X: 495px Y: 1847px  W: 110px H: 110px  |
+| ic_button_settings_gear  | Settings Icon 9  | Main Off-White Blue (light)  | W: 40px H: 40px  |
+| ic_pfp_light  | Face Icon 34  | Main Off-White Blue (light)  | W: 48px H: 47px |
+| ic_button_generate_profile  | Qr Code Icon 12  | Main Off-White Blue (light)  | W: 60px H: 60px |
+| ic_button_sort  | Sort Icon 4  | Main Off-White Blue (light)  | W: 44px H: 44px  |
+| ic_image_gallery  | Image Icon 32  | Main Off-White Blue (light)  | W: 110px H: 110px  |
 
 
 
@@ -162,11 +162,10 @@
 | ------------- | ------------- | ------------- | ------------- |
 | ic_button_back  | -  | -  | -  |
 | ic_pfp_light | -  | - | -  |
-| ic_button_visibility_on_light  | Visibility Icon 3  | Main Off-White Blue (light)  | X: 748px Y: 2603px  W: 32px H: 32px  |
-| ic_button_visibility_off_light  | Visibility Off Icon 3  | Main Off-White Blue (light)  | X: 748px Y: 2603px 
- W: 32px H: 32px |
-| ic_button_vert_dot  | More Vert Icon 2  | Main Off-White Blue (light) | X: 782px Y: 2599px  W: 38px H: 38px |
-| ic_button_send  | Send Icon 2  | Accent Grey (dark)  | X: 779px Y: 3090px  W: 19px H: 19px |
+| ic_button_visibility_on_light  | Visibility Icon 3  | Main Off-White Blue (light)  | W: 32px H: 32px  |
+| ic_button_visibility_off_light  | Visibility Off Icon 3  | Main Off-White Blue (light)  | W: 32px H: 32px |
+| ic_button_vert_dot  | More Vert Icon 2  | Main Off-White Blue (light) | W: 38px H: 38px |
+| ic_button_send  | Send Icon 2  | Accent Grey (dark)  | W: 19px H: 19px |
 | ic_image_holder  | Image placeholder 2  | White (fg) & Accent Lilac (light/midtone) (bg)  | W: 272px H: 319px  |
 
 
@@ -184,14 +183,14 @@
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| ic_button_list  | List Icon 2  | Main Off-White Blue (light)  | X: 1231px Y: 274px  W: 51px H: 51px |
+| ic_button_list  | List Icon 2  | Main Off-White Blue (light)  | W: 51px H: 51px |
 | ic_pfp_light  | -  | -  | X: 1538px Y: 276px  W: 48px H: 47px  |
 | ic_player_nav  | Navigation Icon 4  | Secondary Blue (dark) + Black Outline  | W: 39px H: 39px |
 | ic_qr_pin  | Pin Drop Icon 3  | Black  | W: 41px H: 41px  |
-| ic_button_recentre  | Location Searching Icon 5  | Main Off-White Blue (light)  | X: 1385pxY: 890px  W: 62px H: 62px  |
-| ic_qr_decor  | Qr Code 2 Icon 3  | Black  | X: 1968px Y: 334px  W: 24px H: 24px  |
+| ic_button_recentre  | Location Searching Icon 5  | Main Off-White Blue (light)  | W: 62px H: 62px  |
+| ic_qr_decor  | Qr Code 2 Icon 3  | Black  | W: 24px H: 24px  |
 
-<space>
+
 ## Settings/Edit Profile
 
 ### _Rectangles_
@@ -205,10 +204,10 @@
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| ic_edit_profile_light  | Edit Icon 4  | Main Off-White Blue (light) | X: 496px Y: 3755px W: 24px H: 24px  |
-| ic_edit_pfp  | Add A Photo Icon 4  | Main Off-White Blue (light)  | X: 496px Y: 3811px  W: 24px H: 24px  |    To Be Removed
-| ic_generate_qr  | Login Icon 4  | Main Off-White Blue (light)  | X: 495px Y: 3869px W: 24px H: 24px |
-| ic_edit_profile_dark  | Edit Icon 4  | Secondary Blue (dark)  | X: 1288px Y: 3828px  W: 24px H: 24px  |
+| ic_edit_profile_light  | Edit Icon 4  | Main Off-White Blue (light) | W: 24px H: 24px  |
+| ic_edit_pfp  | Add A Photo Icon 4  | Main Off-White Blue (light)  | W: 24px H: 24px  |    To Be Removed
+| ic_generate_qr  | Login Icon 4  | Main Off-White Blue (light)  | W: 24px H: 24px |
+| ic_edit_profile_dark  | Edit Icon 4  | Secondary Blue (dark)  | W: 24px H: 24px  |
 | ic_visibility_on_dark  | Visibility Icon 1  | Accent Grey/Blue (dark) | W: 24px H: 24px  |
 | ic_visibility_off_dark  | Visibility Off Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
 | ic_contact  | People Alt Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
