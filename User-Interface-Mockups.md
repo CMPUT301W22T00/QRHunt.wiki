@@ -96,6 +96,9 @@
 | ------------- | ------------- | ------------- | ------------- |
 | ic_button_location_on_dark  | Location On Icon 1  | Accent Grey/Blue (dark)  | W: 37px H: 37px |
 | ic_button_location_off_dark  | Location Off Icon 1  | Accent Grey/Blue (dark)  | W: 37px H: 37px  |
+| ic_flag_scanned  | None  | Gradient Blue Scanned (light/midtone) | TBD  |
+| ic_flag_unique_scanned  | None  | Gradient Blue Unique Scanned (midtone/dark) | TBD  |
+| ic_flag_unique  | None  | Gradient Blue Unique (light/dark) | TBD  |
 
 
 
@@ -143,6 +146,9 @@
 | ic_button_generate_profile  | Qr Code Icon 12  | Main Off-White Blue (light)  | W: 60px H: 60px |
 | ic_button_sort  | Sort Icon 4  | Main Off-White Blue (light)  | W: 44px H: 44px  |
 | ic_image_gallery  | Image Icon 32  | Main Off-White Blue (light)  | W: 110px H: 110px  |
+| ic_flag_scanned  | None  | Gradient Blue Scanned (light/midtone) | TBD  |
+| ic_flag_unique_scanned  | None  | Gradient Blue Unique Scanned (midtone/dark) | TBD  |
+| ic_flag_unique  | None  | Gradient Blue Unique (light/dark) | TBD  |
 
 
 
@@ -167,6 +173,9 @@
 | ic_button_vert_dot  | More Vert Icon 2  | Main Off-White Blue (light) | W: 38px H: 38px |
 | ic_button_send  | Send Icon 2  | Accent Grey (dark)  | W: 19px H: 19px |
 | ic_image_holder  | Image placeholder 2  | White (fg) & Accent Lilac (light/midtone) (bg)  | W: 272px H: 319px  |
+| ic_flag_scanned  | None  | Gradient Blue Scanned (light/midtone) | TBD  |
+| ic_flag_unique_scanned  | None  | Gradient Blue Unique Scanned (midtone/dark) | TBD  |
+| ic_flag_unique  | None  | Gradient Blue Unique (light/dark) | TBD  |
 
 
 
@@ -189,6 +198,9 @@
 | ic_qr_pin  | Pin Drop Icon 3  | Black  | W: 41px H: 41px  |
 | ic_button_recentre  | Location Searching Icon 5  | Main Off-White Blue (light)  | W: 62px H: 62px  |
 | ic_qr_decor  | Qr Code 2 Icon 3  | Black  | W: 24px H: 24px  |
+| ic_flag_scanned  | None  | Gradient Blue Scanned (light/midtone) | TBD  |
+| ic_flag_unique_scanned  | None  | Gradient Blue Unique Scanned (midtone/dark) | TBD  |
+| ic_flag_unique  | None  | Gradient Blue Unique (light/dark) | TBD  |
 
 
 ## Settings/Edit Profile
@@ -220,7 +232,7 @@
 
 
 
-## 
+## Template 
 
 ### _Rectangles_
 
