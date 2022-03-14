@@ -45,6 +45,13 @@
 [UI - Rectangles & Icons.pdf](https://github.com/CMPUT301W22T00/QRHunt/files/8228482/UI.-.Rectangles.Icons.pdf)
 
 
+| First Header  | Second Header | First Header  | Second Header |
+| ------------- | ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+
+
 
 
 
