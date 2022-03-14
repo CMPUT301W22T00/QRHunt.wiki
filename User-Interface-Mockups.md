@@ -212,7 +212,11 @@
 | ic_visibility_off_dark  | Visibility Off Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
 | ic_contact  | People Alt Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
 | ic_button_delete  | Delete Outline Icon 1  | Main Red (Midtone)  | W: 24px H: 24px  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ic_social_facebook | None  | Black  | TBD  |
+| ic_social_twitch   | None  | Black  | TBD  |
+| ic_social_youtube  | None  | Black  | TBD  |
+| ic_social_twitter  | None  | Black  | TBD  |
+| ic_social_instagram | None  | Black  | TBD  |
 
 
 
