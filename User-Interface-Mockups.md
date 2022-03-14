@@ -211,7 +211,7 @@
 | ic_visibility_on_dark  | Visibility Icon 1  | Accent Grey/Blue (dark) | W: 24px H: 24px  |
 | ic_visibility_off_dark  | Visibility Off Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
 | ic_contact  | People Alt Icon 1  | Accent Grey/Blue (dark)  | W: 24px H: 24px  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ic_button_delete  | Delete Outline Icon 1  | Main Red (Midtone)  | W: 24px H: 24px  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
 
