@@ -191,7 +191,7 @@
 | ic_button_recentre  | Location Searching Icon 5  | Main Off-White Blue (light)  | X: 1385pxY: 890px  W: 62px H: 62px  |
 | ic_qr_decor  | Qr Code 2 Icon 3  | Black  | X: 1968px Y: 334px  W: 24px H: 24px  |
 
-
+<space>
 ## Settings/Edit Profile
 
 ### _Rectangles_
