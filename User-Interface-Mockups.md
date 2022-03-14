@@ -49,13 +49,16 @@
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| rec_action_bar  | Black  | 0  | 70  | None  |     Missing
 
 ### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| ic_button_search  | Search Icon 2  | Main Off-White Blue (light)  | X: 493px
+Y: 276px
+W: 43px
+H: 43px  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
