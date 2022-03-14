@@ -55,10 +55,7 @@
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
-| ic_button_search  | Search Icon 2  | Main Off-White Blue (light)  | X: 493px |
-                                                                      Y: 276px
-                                                                      W: 43px
-                                                                      H: 43px  
+| ic_button_search  | Search Icon 2  | Main Off-White Blue (light)  | X: 493px Y: 276px W: 43px H: 43px | 
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
