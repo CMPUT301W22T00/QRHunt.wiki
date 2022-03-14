@@ -16,36 +16,39 @@
 
 
 # Opening App + Scanning
-![Storyboard Seq 1 - FINAL (compressed)](https://user-images.githubusercontent.com/96447342/153938157-5f88b36e-c022-4b62-99ce-5fe8cb84f71e.png)
+![Opening App + Scanning](https://user-images.githubusercontent.com/96447342/158090594-bc2758cc-662c-4bb1-945a-b023dcc69c2b.png)
 
 
 
 # Searching Players + Browsing Profile & QRs
-![Storyboard Seq 2 - FINAL](https://user-images.githubusercontent.com/96447342/153950150-91c3216b-9d8d-4d2f-b4c0-f7f42d8e4a9e.png)
+![Searching Players + Browsing Profile   QRs](https://user-images.githubusercontent.com/96447342/158090614-11e8db25-d933-44c5-9470-91afb9eecfb6.png)
 
 
 
 # Map + User Profile & QRs
-![Storyboard Seq 3 - FINAL](https://user-images.githubusercontent.com/96447342/153953641-483691bc-8c4c-40bf-ab39-cc4178c511df.png)
+![Map + User Profile   QRs](https://user-images.githubusercontent.com/96447342/158090629-5cdd86aa-7d6e-4eda-9bd2-fe1c60a90ac3.png)
 
 
 
 # Viewing Game-Wide High Scores
-![Storyboard Seq 4 - FINAL](https://user-images.githubusercontent.com/96447342/153952077-92c63fef-f5ee-4757-83b7-c7a608f48c38.png)
+![Viewing Game-Wide High Scores](https://user-images.githubusercontent.com/96447342/158090649-2c4eec83-662a-40d4-b378-a48dae2c6680.png)
 
 
 # Generating User's QR Profile
-![Storyboard Seq 5 - FINAL](https://user-images.githubusercontent.com/96447342/153945460-98400af6-2d2b-490b-b4d3-2f28ab3b5b90.png)
+![Generating User's QR Profile](https://user-images.githubusercontent.com/96447342/158090680-b5314779-bcd6-4ab6-bec4-154dd6e97e09.png)
 
 
 # Accessing Account on Other Devices
-![Storyboard Seq 6 - FINAL](https://user-images.githubusercontent.com/96447342/153947924-1bef6865-d3bf-4553-964e-0797996811c1.png)
+![Accessing Account on Other Devices](https://user-images.githubusercontent.com/96447342/158090694-0f614448-e791-4847-b0ea-74a4b7c70c74.png)
 
 
-# Owner View
-![Storyboard Seq 7 - FINAL](https://user-images.githubusercontent.com/96447342/153958731-bf03933b-180c-41da-a714-1c58a577d20a.png)
+# Owner View - Editing + Deleting Player Account
+![Owner View - Editing + Deleting Player Account](https://user-images.githubusercontent.com/96447342/158090705-8c96c587-5330-4971-88c4-1d6e936c4bba.png)
 
-![Storyboard Seq 8 - FINAL](https://user-images.githubusercontent.com/96447342/153960099-22d3c848-8f9d-4126-b6b5-32cc6406a8f4.png)
+
+# Owner View - Deleting Player QR Profile
+![Owner View - Deleting Player QR Profile](https://user-images.githubusercontent.com/96447342/158090752-b977a9ad-a8a0-40c5-b124-518803542320.png)
+
 
 
 
