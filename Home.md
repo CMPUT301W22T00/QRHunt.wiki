@@ -6,7 +6,7 @@
 - [Kezziah Ayuno](https://github.com/kezzayuno)
 - [Matt Marcus](https://github.com/Mattwmaster58)
 - [Alinn Martinez](https://github.com/QueenBeta)
-- [Anya Hanatuk](https://github.com/ahanatuke)
+- [Anya Hanatuke](https://github.com/ahanatuke)
 - [Omar Niazie](https://github.com/niazieo)
 - [Allan Ma](https://github.com/Holy-Hero)
 
