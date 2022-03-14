@@ -30,19 +30,18 @@
 - Has the scanned (already by user (you)) flag 
 
 # User Interface (UI) Mockups - Labelled
+![UI (Labelled)](https://user-images.githubusercontent.com/96447342/158090849-20db0a0c-e5b3-458b-ad20-fa6e4eefa984.png)
 
-![UI (Labelled) Project 3 Update](https://user-images.githubusercontent.com/96447342/158053901-521390ca-e598-47c1-ad8b-5426c494e485.png)
 
 # User Interface (UI) Mockups - No Labels
+![UI (No Labels)](https://user-images.githubusercontent.com/96447342/158090861-581e8510-7eac-4b3c-b209-c2f7e15e66fe.png)
 
-![UI (No Labels) - Project 3 Update](https://user-images.githubusercontent.com/96447342/158053907-e1f52aca-be49-479c-bbd3-e635255371e6.png)
 
 # User Interface (UI) Colour Scheme
+![QRHunt Colour Scheme](https://user-images.githubusercontent.com/96447342/158090871-274d8c5e-3fd8-48ec-8a4c-233aae16d009.png)
 
-![Colour Scheme](https://user-images.githubusercontent.com/96447342/157789830-c9231e13-dd56-4feb-abf6-68cf6f583491.png)
 
 # User Interface (UI) Icon & Item Details
-
 [UI - Rectangles & Icons.pdf](https://github.com/CMPUT301W22T00/QRHunt/files/8228482/UI.-.Rectangles.Icons.pdf)
 
 
