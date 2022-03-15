@@ -30,15 +30,18 @@
 - Has the scanned (already by user (you)) flag 
 
 # User Interface (UI) Mockups - Labelled
-![UI (Labelled)](https://user-images.githubusercontent.com/96447342/158090849-20db0a0c-e5b3-458b-ad20-fa6e4eefa984.png)
+![UI (Labelled)](https://user-images.githubusercontent.com/96447342/158312949-c1f74cf2-c5dd-4656-9da4-33d534ba1590.png)
+
 
 
 # User Interface (UI) Mockups - No Labels
-![UI (No Labels)](https://user-images.githubusercontent.com/96447342/158090861-581e8510-7eac-4b3c-b209-c2f7e15e66fe.png)
+![UI (No Labels)](https://user-images.githubusercontent.com/96447342/158312967-0ada5fe7-d1f6-468d-b626-229008b88f44.png)
+
 
 
 # User Interface (UI) Colour Scheme
 ![QRHunt Colour Scheme](https://user-images.githubusercontent.com/96447342/158090871-274d8c5e-3fd8-48ec-8a4c-233aae16d009.png)
+
 
 
 # User Interface (UI) Icon & Item Details
