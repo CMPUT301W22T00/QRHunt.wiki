@@ -223,3 +223,90 @@ To do (for next two weeks):
 - Code Base Prototype Planning (should have half of the requirements, tangible to the user, source code in repo)
 - Planning Test Cases
 - Sprint Planning and Reviews -- maintaining record of what user stories are planned for each weekly sprint at its start (who is working on them)
+
+# **Meet 3**
+
+Date: 2022-03-18 
+
+Total Time: 4hrs
+
+Start Call: 3PM MST
+
+Attendance: 
+- Matt Marcus
+- Alinn Martinez
+- Kezziah Ayuno
+- Anya Hanatuke
+- Omar Niazie
+- Allan Ma
+
+Agenda: 
+- Round updates 
+- Review of database
+- Review UML
+- UI & Storyboard review/walkthrough
+- Plan for the next two weeks 
+
+Meeting Notes:
+NA
+
+Overview: 
+
+Additional Notes:
+NA
+
+Next Meeting Discussion:
+NA
+
+To do (for next two weeks): 
+NA
+
+# **Meet 3**
+
+Date: 2022-03-25
+
+Total Time: 1hrs
+
+Start Call: 3PM MST
+
+Attendance: 
+- Matt Marcus
+- Alinn Martinez
+- Kezziah Ayuno
+- Anya Hanatuke
+- Omar Niazie
+- Allan Ma
+
+Agenda: 
+- Round updates 
+- Reviewed TA feedback
+- Plan for the next two weeks 
+
+Meeting Notes:
+- Database is pretty much finalized
+- Updates every four minutes for the leaderboard
+- Small graphical issues (need to get search to work either by enter or some other method) 
+- Fix settings UI
+- Update UI, Storyboard, Mockups
+- Do intent tests, junit, .XML update
+- Presentation (get that finished)
+- UML update 
+- Set up unique username
+- Map has distance but still needs call out 
+- Scanner needs indicator for scan
+
+Overview: 
+
+Additional Notes:
+- Last meeting for the semester!
+
+Next Meeting Discussion:
+NA
+
+To do: 
+- Search functionality and UI 
+- Unique Username in settings
+- Leaderboard UI and functionality
+- Practice presentation
+- Small bugs / Small functionality 
+- Clean up code / add documentation 
