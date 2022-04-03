@@ -50,12 +50,12 @@
 
 
 
-# Owner View - Deleting Player QR Profile
+# Owner View - Deleting Player QR ProfileOwner View - Deleting Player Account
 ![08 Owner View - Deleting Player Account](https://user-images.githubusercontent.com/96447342/159831987-2b7be246-003d-4f9c-b540-613b44000ef0.png)
 
 
 
-# Owner View - Deleting Player Account
+# Owner View - Deleting Player QR Profile
 ![09 Owner View - Deleting Player QR Profile](https://user-images.githubusercontent.com/96447342/159832000-672d2558-430d-453a-992f-57190a4d6d9a.png)
 
 
