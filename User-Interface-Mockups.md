@@ -73,6 +73,7 @@
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | rec_nav_bar (Doesn't exist in project)  | Black  | 0  | 80  | None  |
+| rec_bottom_nav_highlight | Accent Blue (light) | 8  | 25  | None  |
 
 #### _Icons_
 
