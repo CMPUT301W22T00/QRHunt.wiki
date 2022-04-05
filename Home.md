@@ -42,6 +42,9 @@
 #### Bottom Navigation
 - Doesn't carry to all activates; wouldn't function in other activities.
 
+#### Top Navigation
+- Search icon and functionality wasn't continued to map fragment due to functionality issues.
+
 #### Leaderboard
 - Admin actions are not available through the leaderboard. Couldn't pass the entire player object to check if admin.
 
