@@ -14,19 +14,19 @@
 
 ## Differences in User vs. Player Interfaces
            
-### User's (yours) QR Library:
+#### User's (yours) QR Library:
 - Only has the unique QR flags
 - Has the sort by option
 
-### User's (yours) QR Profile:
+#### User's (yours) QR Profile:
 - Only has the unique QR flag (if applicable)
 
-### Player's (other players from the user's (your) perspective) QR Library:
+#### Player's (other players from the user's (your) perspective) QR Library:
 - Has the username at the top
 - Has the unique QR flags
 - Has the scanned (already by user (you)) QR flags
 
-### Player's (other players from the user's (your) perspective) QR Profile:
+#### Player's (other players from the user's (your) perspective) QR Profile:
 - Has the scanned (already by user (you)) flag 
 
 # User Interface (UI) Mockups - Labelled
