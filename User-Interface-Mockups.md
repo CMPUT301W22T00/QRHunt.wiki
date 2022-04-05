@@ -30,13 +30,11 @@
 - Has the scanned (already by user (you)) flag 
 
 # User Interface (UI) Mockups - Labelled
-![UI (Labelled)](https://user-images.githubusercontent.com/96447342/159831791-3fc044bc-cf6e-4d79-b608-b4016a62e4b4.png)
-
+![UI (Labelled)](https://user-images.githubusercontent.com/96447342/161806890-0b4cc5f0-38a8-4595-9f65-c6b09f817bd6.png)
 
 
 # User Interface (UI) Mockups - No Labels
-![UI (No Labels)](https://user-images.githubusercontent.com/96447342/159831816-fa33cb2a-a6fb-430e-809a-acef4a368300.png)
-
+![UI (No Labels)](https://user-images.githubusercontent.com/96447342/161807515-c6d03252-8d74-4018-a556-53979a6217b7.png)
 
 
 # User Interface (UI) Colour Scheme
