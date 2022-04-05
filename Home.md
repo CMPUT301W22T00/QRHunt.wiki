@@ -23,105 +23,28 @@
 ## Project 3 Deliverables
 - [UML](https://github.com/CMPUT301W22T00/QRHunt/wiki/UML)
 
-### User Story Completion Assessment:
-
-**01.01.01** - DONE
-
-**01.02.01**- FUNCTIONAL (NO UI)
-
-**01.03.01** - FUNCTIONAL (NO UI)
-
-**01.04.01** - FUNCTIONAL (NO UI)
-
-**01.05.01** - DONE
-
-**01.06.01** - FUNCTIONAL (NO UI)
-
-
-**01.07.01** - NOT DONE
-
-
-**02.01.01** - INCOMPLETE 
-
-**02.02.01** - NOT DONE
-
-**02.03.01** - NOT DONE
-
-**02.04.01** - NOT DONE
-
-**02.05.01** - NOT DONE
-
-
-**03.01.01** - NOT DONE
-
-**03.02.01** - NOT DONE
-
-
-**04.01.01** - INCOMPLETE
-
-**04.02.01** - DONE
-
-
-**05.01.01** - NOT DONE
-
-**05.02.01** - DONE
-
-
-**06.01.01** - INCOMPLETE (PINS ON MAP, NO CALLOUT INFO)
-
-**07.01.01** - NOT DONE
-
-**07.02.01** - NOT DONE
-
-**07.03.01** - NOT DONE
-
-**07.04.01** - NOT DONE
-
-**07.05.01** - NOT DONE
-
-
-**08.01.01** - DONE 
-
-**08.02.01** - NOT DONE
-
-
-**09.01.01** - FUNCTIONAL (NO ADMIN IMPLEMENTATION)
-
-**09.02.01** - NOT DONE
-
-**09.03.01** - INCOMPLETE
-
-
-### Deliverables CheckList
-
-**Addressing Feedback:** DONE
-
-
-**Code Base of Prototype:** DONE (Coding convention: camelCase for methods and variables + PascalCase for classes + CAPS for static / final variables; What we have completed can be seen in the User Stories ProductBacklog or Part 3 Deliverables in Wiki)
-
-
-**Code Documentation:** DONE (Javadoc + commented all source code where necessary with issues + introductory comment)
-
-
-**Test Cases:** DONE (1 Intent Test as discussed last week's meeting with TA + some Junit tests) 
-
-
-**Object-Oriented Design:** DONE 
-
-
-**Product Backlog:** DONE (We have a Part 3 Product Backlog + Users Stories Product Backlog)
-
-
-**User Interface Mockups and Storyboard Sequences:** DONE
-
-
-**Sprint Planning and Reviews:** DONE (Check who was assigned issues and who reviewed their PR -- Seen in Done Column of User Stories Backlog)
-
-
-**Demonstration:** DONE BY 3/16/2022
-
-
-**Tool use:** DONE
-
-
 ## Project 4 Deliverables
+
+
+## Unresolved Issues & Notes
+
+# JavaDocs
+- They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
+
+# Leaderboard
+- Admin actions/permissions are not supported on leaderboard. The reason definitely isn't technical and has nothing to do with the fact that I couldn't pass the entire player object to check if they're the admin. instead the reason is because it would tempt admins to delete high scoring profiles in order to give themselves an edge.
+
+# Map
+- QR pin callout doesn't close when you tap on a different pin or tap outside the pin.
+
+# Search 
+- Is currently case sensitive.
+
+# Player
+ - In theory, QrLibrary is _perfectly_ serializable. The android runtime disagrees. We're leaving it this way for now because confusingly, everything seems to work.
+
+# playableQrCode
+- The class is transient → will not be serialized.
+
+# qrCodeProcessor
+- Hacky way to get location not to be null. Apparently just requesting it is not enough to get the location manager working even if we never care about the result, it will be messed up if it breaks in the future, we may need to implement more of LocationCallback but it's working now.        https://stackoverflow.com/questions/29441384/fusedlocationapi-getlastlocation-always-null/29854418#29854418
