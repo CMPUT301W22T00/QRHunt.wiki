@@ -25,7 +25,7 @@
 
 ## Project 4 Deliverables
 
-### Presentation
+#### Presentation
 
 
 ## Unresolved Issues & Notes
@@ -34,7 +34,7 @@
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
 
 #### Leaderboard
-- Admin actions/permissions are not supported on leaderboard. The reason definitely isn't technical and has nothing to do with the fact that I couldn't pass the entire player object to check if they're the admin. instead the reason is because it would tempt admins to delete high scoring profiles in order to give themselves an edge.
+- Admin actions are not available through the leaderboard. Couldn't pass the entire player object to check if admin.
 
 #### Map
 - QR pin callout doesn't close when you tap on a different pin or tap outside the pin.
