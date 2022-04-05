@@ -28,23 +28,23 @@
 
 ## Unresolved Issues & Notes
 
-# JavaDocs
+### JavaDocs
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
 
-# Leaderboard
+### Leaderboard
 - Admin actions/permissions are not supported on leaderboard. The reason definitely isn't technical and has nothing to do with the fact that I couldn't pass the entire player object to check if they're the admin. instead the reason is because it would tempt admins to delete high scoring profiles in order to give themselves an edge.
 
-# Map
+### Map
 - QR pin callout doesn't close when you tap on a different pin or tap outside the pin.
 
-# Search 
+### Search 
 - Is currently case sensitive.
 
-# Player
+### Player
  - In theory, QrLibrary is _perfectly_ serializable. The android runtime disagrees. We're leaving it this way for now because confusingly, everything seems to work.
 
-# playableQrCode
+### playableQrCode
 - The class is transient → will not be serialized.
 
-# qrCodeProcessor
+### qrCodeProcessor
 - Hacky way to get location not to be null. Apparently just requesting it is not enough to get the location manager working even if we never care about the result, it will be messed up if it breaks in the future, we may need to implement more of LocationCallback but it's working now.        https://stackoverflow.com/questions/29441384/fusedlocationapi-getlastlocation-always-null/29854418#29854418
