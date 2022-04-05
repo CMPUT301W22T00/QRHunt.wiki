@@ -39,6 +39,9 @@
 #### JavaDocs
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
 
+#### Bottom Navigation
+- Doesn't carry to all activates; wouldn't function in other activities.
+
 #### Leaderboard
 - Admin actions are not available through the leaderboard. Couldn't pass the entire player object to check if admin.
 
