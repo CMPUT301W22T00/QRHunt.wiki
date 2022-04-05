@@ -30,7 +30,7 @@
 
 ## Unresolved Issues & Notes
 
-### JavaDocs
+#### JavaDocs
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
 
 ### Leaderboard
