@@ -32,7 +32,9 @@
 
 #### Loading Delays
 - Map loads slowly for some users. Sometimes recentre button needs to be click to load map or user has to zoom out really far.
-- 
+- Score takes a while to update on the app UI and so does the QR library if a new QR is added. Switching between the activities forces the update to appear.
+- Comments take a moment to load.
+- Leaderboard takes a moment to load and the rankings and values take a while to update.
 
 #### JavaDocs
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
