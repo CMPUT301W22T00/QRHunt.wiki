@@ -46,13 +46,13 @@
 
 ## Main Screen
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | rec_action_bar (Doesn't exist in project) | Black  | 0  | 70  | None  |     
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -68,13 +68,13 @@
 
 ## Navigation Bottom-Sheet
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | rec_nav_bar (Doesn't exist in project)  | Black  | 0  | 80  | None  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -92,13 +92,13 @@
 
 ## Map
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | - | - | - | - | - |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -118,7 +118,7 @@
 
 ## After Scan
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -126,7 +126,7 @@
 | rec_image_holder_after_scan  | White & Accent Lilac (light/midtone)  | 8  | 100  | None |
 | rec_button_take_photo  | Main Off-White Blue (light)  | 10 | 48  | None |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -142,13 +142,13 @@
 
 ## Search
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | rec_search_username  | Main Off-White Blue (light)  | 10  | 100  | None  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -161,7 +161,7 @@
 
 ## User/Player Profile
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -172,7 +172,7 @@
 | rec_highest_unique | Secondary Blue (dark)  | L: 6 R: 20 | 100  | None  |
 | rec_callout_bg  | Secondary Blue (dark)  | 10  | 100  | None  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -190,7 +190,7 @@
 
 ## QR Profile
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -198,7 +198,7 @@
 | rec_add_comment  | Accent Blue (light)  | 6  | 30  | None |
 | rec_image_holder_bg  | White & Accent Lilac (light/midtone)  | 8  | 100  | None  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -215,13 +215,13 @@
 
 ## Settings
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | - | - | - | - | - |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -235,13 +235,13 @@
 
 ## Edit Profile
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | rec_fragment_edit_bg  | Main Off-White Blue (light)  | 6  | 100  | None  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -257,7 +257,7 @@
 
 ## Leaderboard
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -268,7 +268,7 @@
 | rec_rank_panel_bg  | Main Blue (midtone)  | 18  | 75  | Opacity: 26% Angle: 90°  Distance: 5px Size: 10px  |
 | rec_rank_panel_fg  | Main Blue (midtone)  | 20  | 100  | Opacity: 30% Angle: 90  Distance: 5px Size: 10px |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
@@ -286,7 +286,7 @@
 
 ## Template 
 
-### _Rectangles_
+#### _Rectangles_
 
 | **Name**  | **Colour** | **Roundness (px)**  | **Opacity %** | **Drop Shadow** |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -296,7 +296,7 @@
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 
-### _Icons_
+#### _Icons_
 
 | **Name**  | **Android Name** | **Colour**  | **Dimensions** |
 | ------------- | ------------- | ------------- | ------------- |
