@@ -30,6 +30,10 @@
 
 ## Unresolved Issues & Notes
 
+#### Loading Delays
+- Map loads slowly for some users. Sometimes recentre button needs to be click to load map or user has to zoom out really far.
+- 
+
 #### JavaDocs
 - They don't generate; this seems like it's a bug in one of the recent patches for Android Studio. So it's not an error in our code.
 
