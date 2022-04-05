@@ -49,4 +49,4 @@
 - The class is transient → will not be serialized.
 
 #### qrCodeProcessor
-- Hacky way to get location not to be null. Apparently just requesting it is not enough to get the location manager working even if we never care about the result, it will be messed up if it breaks in the future, we may need to implement more of LocationCallback but it's working now.        https://stackoverflow.com/questions/29441384/fusedlocationapi-getlastlocation-always-null/29854418#29854418
+- Hacky way to get location not to be null. Apparently just requesting it is not enough to get the location manager working even if we never care about the result, will be messed up if it breaks in the future. We may need to implement more of LocationCallback but it's working now.        https://stackoverflow.com/questions/29441384/fusedlocationapi-getlastlocation-always-null/29854418#29854418
