@@ -25,8 +25,9 @@
 
 ## Project 4 Deliverables
 
-#### Presentation
+#### [Presentation link](https://www.canva.com/design/DAE722J89nU/25JfaLgHAB0Wd-1wys88aQ/edit?utm_content=DAE722J89nU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
+#### [Full Demo Video](https://www.youtube.com/watch?v=hIklH-_8Q9I)
 
 ## Unresolved Issues & Notes
 
